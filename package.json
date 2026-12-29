@@ -1,0 +1,9 @@
+{
+  "name": "ghostprint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-local file metadata inspection and cleaning",
+  "scripts": {
+    "test": "node tests/smoke.cjs"
+  }
+}
