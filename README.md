@@ -2,7 +2,7 @@
 
 Free, open-source metadata inspection and cleaning for photos and documents. Your files stay in your browser.
 
-[Download source ZIP](https://github.com/hey-itsaugust/Ghostprint/archive/refs/heads/main.zip) · [MIT License](LICENSE)
+[Open app](https://ghostprint-sandy.vercel.app/) · [Download source ZIP](https://github.com/hey-itsaugust/Ghostprint/archive/refs/heads/main.zip) · [MIT License](LICENSE)
 
 <a href="https://www.buymeacoffee.com/itsaugust"><img src="dist/support-flower.svg" alt="Buy me a flower" width="185"></a>
 
